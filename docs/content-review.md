@@ -23,6 +23,6 @@ A pesquisa não confirmou tempo de mercado, certificações, garantias, marcas d
 
 ## Preservação do template
 
-Estrutura de seções, CSS, cores, fotos, ilustrações, animações, carrossel e simulador foram mantidos. Nenhuma seta foi adicionada. Os arquivos de imagem existentes foram preservados; as referências ao logotipo antigo deram lugar ao nome e às iniciais BC em SVG de texto. O compartilhamento utiliza a casa ilustrativa já existente no projeto. Não foi criado um logotipo oficial.
+Estrutura de seções, CSS, cores, fotos, ilustrações, animações, carrossel e simulador foram mantidos. Nenhuma seta foi adicionada. As referências ao logotipo antigo deram lugar ao nome e às iniciais BC em SVG de texto. Não foi criado um logotipo oficial. Conforme solicitado, o site não define OG image nem favicon; os metadados de imagem e os arquivos antigos de compartilhamento e ícones de navegador foram removidos.
 
 O domínio e a hospedagem não fazem parte deste envio ao GitHub. A política de indexação do template foi mantida.

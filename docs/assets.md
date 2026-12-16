@@ -1,6 +1,6 @@
 # Imagens e identidade visual
 
-Na adaptação para a Barbieri e Costa Pinturas, todas as imagens do template foram preservadas sem alteração. `assets/brand/wordmark.svg` exibe o nome da empresa e `assets/brand/monogram.svg` exibe as iniciais BC nos mesmos espaços de marca. São SVGs de texto, não um logotipo oficial. As imagens antigas de marca permanecem como referência do template e não são usadas na página. A imagem de compartilhamento usa a casa ilustrativa existente.
+Na adaptação para a Barbieri e Costa Pinturas, as fotos e ilustrações do template foram preservadas sem alteração. `assets/brand/wordmark.svg` exibe o nome da empresa e `assets/brand/monogram.svg` exibe as iniciais BC nos mesmos espaços de marca. São SVGs de texto, não um logotipo oficial. As imagens antigas de marca permanecem como referência do template e não são usadas na página. O site não define imagem de compartilhamento nem favicon; os arquivos antigos de OG image e ícones de navegador foram removidos.
 
 Os arquivos ficam em `public/` e são servidos junto com o site. O rolo, o pincel, a textura, as pinceladas e a casa são imagens ilustrativas geradas com a ferramenta ImageGen do ChatGPT para esta prévia. A casa é a base visual do simulador.
 
@@ -8,7 +8,6 @@ Os arquivos ficam em `public/` e são servidos junto com o site. O rolo, o pince
 | --- | --- |
 | `assets/brand/logo-original.png` | Logotipo fornecido pela FA Pinturas, preservado como referência. |
 | `assets/brand/logo-transparent.png`, `assets/brand/logo-header.png` | Mesmo logotipo, tratado localmente para remover o fundo branco, suavizar o contorno e ajustar a margem. As proporções e o desenho foram preservados. |
-| `favicon.png`, `favicon-32x32.png`, `favicon-48x48.png`, `apple-touch-icon.png`, `og-image.png` | Exportações do logotipo original, centralizadas e preservando transparência. A imagem Open Graph mede 1200 × 630. |
 | `assets/painting/hero-paint-roller.png`, `assets/painting/hero-paint-roller-mobile.png` | Rolo gerado com fundo transparente e exportado em 1320 × 937 e 700 × 497. |
 | `assets/painting/large-paint-brush.png` | Pincel gerado com fundo transparente, recortado e exportado em 606 × 1080. |
 | `assets/textures/navy-paint-texture.jpg` | Superfície de tinta gerada, reduzida e exportada como JPEG de 1280 × 720. |

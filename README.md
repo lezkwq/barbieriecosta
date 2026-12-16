@@ -32,4 +32,4 @@ O Vite grava a distribuição estática em `dist/`. O projeto usa React, TypeScr
 
 ## Publicação definitiva
 
-As fontes e os dados pesquisados estão em [revisão de conteúdo](docs/content-review.md). Para hospedar, configure o domínio definitivo no provedor e sirva a pasta `dist/`. O template mantém `noindex, nofollow`; na publicação definitiva, configure a URL canônica, `og:url`, a URL absoluta de `og:image` e o campo `url` dos dados estruturados, além da política de indexação. O envio deste projeto ao GitHub não configura hospedagem nem domínio.
+As fontes e os dados pesquisados estão em [revisão de conteúdo](docs/content-review.md). Para hospedar, configure o domínio definitivo no provedor e sirva a pasta `dist/`. O template mantém `noindex, nofollow`; na publicação definitiva, configure a URL canônica, `og:url` e o campo `url` dos dados estruturados, além da política de indexação. O site não define imagem de compartilhamento nem favicon, conforme solicitado. O envio deste projeto ao GitHub não configura hospedagem nem domínio.
