@@ -1,5 +1,7 @@
 # Imagens e identidade visual
 
+Na adaptação para a Barbieri e Costa Pinturas, todas as imagens do template foram preservadas sem alteração. `assets/brand/wordmark.svg` exibe o nome da empresa e `assets/brand/monogram.svg` exibe as iniciais BC nos mesmos espaços de marca. São SVGs de texto, não um logotipo oficial. As imagens antigas de marca permanecem como referência do template e não são usadas na página. A imagem de compartilhamento usa a casa ilustrativa existente.
+
 Os arquivos ficam em `public/` e são servidos junto com o site. O rolo, o pincel, a textura, as pinceladas e a casa são imagens ilustrativas geradas com a ferramenta ImageGen do ChatGPT para esta prévia. A casa é a base visual do simulador.
 
 | Arquivo em `public/` | Origem e tratamento |

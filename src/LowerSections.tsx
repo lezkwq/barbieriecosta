@@ -11,7 +11,7 @@ import { asset, business, whatsapp } from './business'
 import './lower.css'
 
 const art = {
-  logo: asset('assets/brand/logo-header.png'),
+  logo: asset('assets/brand/monogram.svg'),
   brush: asset('assets/painting/large-paint-brush.png'),
   brushWebp: asset('assets/painting/large-paint-brush.webp'),
   navyTexture: asset('assets/textures/navy-paint-texture.jpg'),
@@ -26,9 +26,9 @@ const annotations = [
   ['acabamento', 'Acabamento caprichado'],
   ['cuidado', 'Cuidado com o imóvel'],
   ['preco', 'Preço justo'],
-  ['experiencia', 'Experiência na pintura'],
+  ['experiencia', 'Equipe de confiança'],
   ['organizacao', 'Organização'],
-  ['atendimento', 'Atendimento direto'],
+  ['atendimento', 'Atendimento 24 horas'],
 ] as const
 
 type Review = {
@@ -39,15 +39,12 @@ type Review = {
 }
 
 const reviews: readonly Review[] = [
-  { name: 'Claudia Cristina Medeiros', initials: 'CM', quote: 'Excelente profissional! Muito caprichoso e atencioso aos detalhes, e principalmente cuidadoso.' },
-  { name: 'Bruna Ribeiro', initials: 'BR', quote: 'Atencioso, serviço rápido e impecável, no detalhe. Ainda deixou tudo limpo, recomendo!' },
-  { name: 'Claudinei Pressi', initials: 'CP', quote: 'Bom pintor , cumpre com o acordado , termina serviço. Indico. De confiança' },
-  { name: 'Paulo Ricardo Werner', initials: 'PW', quote: 'Excelente trabalho, serviço prestado com ótima qualidade, entregou a obra muito rápido e um valor muito bom. Recomendo a todos.' },
-  { name: 'Edson Junior', initials: 'EJ', quote: 'Ele foi pontual, cuidadoso e o acabamento ficou excelente. Entregou tudo no prazo, sem bagunça e com muito capricho.' },
-  { name: 'Guilherme Rodrigues', initials: 'GR', quote: 'Muito educado, prestativo. Missão dada missão cumprida. Fez uma pintura Para nossa imobiliária, em um dos apartamentos. Super recomendo...' },
-  { name: 'Tais Cristina Pereira', initials: 'TP', quote: 'Serviço bem feito, preço justo e muita responsabilidade. Com certeza voltaria a contratar.' },
-  { name: 'Eliane dos Santos', initials: 'ES', quote: 'Rapidez, qualidade da pintura e atendimento ótimo! Recomendo!' },
-  { name: 'Gabriel Godoi', initials: 'GG', quote: 'O serviço é muito bem prestado, com capricho e organização. Recomendo.' },
+  { name: 'Luana Barbieri', initials: 'LB', quote: 'Trabalho muito bem feito, com atenção aos detalhes e ótimo acabamento. Profissional pontual, organizado e comprometido com o resultado. Recomendo muito' },
+  { name: 'Jacson Luis Neinas', initials: 'JN', quote: 'Trabalho muito bem feito. Profissionais dedicados e de confiança. 👏🏻👏🏻👏🏻👏🏻APROVADO.' },
+  { name: 'Patricia PC', initials: 'PC', quote: 'Serviço da melhor qualidade,muito capricho e excelência,recomendo de olhos fechados' },
+  { name: 'Terezinha Barbieri', initials: 'TB', quote: 'Trabalho execelente, recomendo! Terminou no tempo combinado e comnpreco justo!' },
+  { name: 'Carlos Rodrigues', initials: 'CR', quote: 'Excelente trabalho, com muito capricho, disponibilidade,  compromisso do, muito bom profissional.' },
+  { name: 'Patrick Pereira', initials: 'PP', quote: 'Ótima experiência, excelentes profissionais!' },
 ]
 
 const paintColors = [
@@ -68,7 +65,7 @@ function Differentials() {
           <span />
           <span />
         </div>
-        <h2 id="why-title" className="why-title">Por que escolher<br /><strong>a FA Pinturas?</strong></h2>
+        <h2 id="why-title" className="why-title">Capricho que faz<br /><strong>a diferença.</strong></h2>
         <picture className="why-brush">
           <source srcSet={art.brushWebp} type="image/webp" />
           <img src={art.brush} alt="" width="606" height="1080" loading="lazy" decoding="async" />
@@ -92,15 +89,15 @@ function Differentials() {
           <li>
             <ShieldCheck className="why-icon why-icon--orange" size={27} aria-hidden="true" />
             <div>
-              <h3>Cuidado em cada detalhe</h3>
-              <p>Da preparação ao acabamento, o cuidado com o ambiente faz parte de uma pintura bem executada.</p>
+              <h3>Organização e cuidado com seu espaço</h3>
+              <p>Uma pintura bem feita aparece no acabamento. O cuidado e a dedicação são pontos lembrados por nossos clientes.</p>
             </div>
           </li>
           <li>
             <ChatCircleText className="why-icon why-icon--navy" size={27} aria-hidden="true" />
             <div>
-              <h3>Atendimento próximo</h3>
-              <p>Converse diretamente com a FA Pinturas, explique o que precisa e receba orientações para o seu orçamento.</p>
+              <h3>Aberto 24 horas, todos os dias</h3>
+              <p>Fale com a Barbieri e Costa Pinturas pelo WhatsApp. Conte sua ideia e combine o orçamento, os prazos e a execução do serviço.</p>
             </div>
           </li>
         </ul>
@@ -184,7 +181,7 @@ function Reviews() {
       } as CSSProperties}
     >
       <div className="shell reviews-inner">
-        <h2 id="reviews-title">O que nossos <strong>clientes</strong><br /> estão dizendo</h2>
+        <h2 id="reviews-title">A confiança de quem<br /> <strong>já contratou</strong></h2>
         <p className="reviews-rating"><Star size={18} weight="fill" aria-hidden="true" /> {business.rating}</p>
         <div data-reviews onKeyDown={changeByKey} role="group" aria-label="Avaliações selecionadas do Google">
           <div
@@ -223,7 +220,7 @@ function Reviews() {
         <div className="reviews-links">
           <a className="reviews-all" href={business.maps} target="_blank" rel="noopener noreferrer">Ver todas as avaliações no Google</a>
           <a className="btn btn-light" href={whatsapp(business.messages.reviews)} target="_blank" rel="noopener noreferrer">
-            <WhatsappLogo size={20} aria-hidden="true" /> Quero renovar meu imóvel
+            <WhatsappLogo size={20} aria-hidden="true" /> Quero falar com a equipe
           </a>
         </div>
       </div>
@@ -241,11 +238,11 @@ function ColorVisualizer() {
     <section id="cores" className="visualizer" data-color-visualizer aria-labelledby="colors-title">
       <div className="shell visualizer-layout">
         <div className="visualizer-copy">
-          <h2 id="colors-title">Imagine sua casa<br /> com <strong>novas cores.</strong></h2>
-          <p>Escolha uma tonalidade, visualize uma possibilidade para a fachada e converse com a gente sobre sua próxima pintura.</p>
+          <h2 id="colors-title">Uma nova cor,<br /> um <strong>novo começo.</strong></h2>
+          <p>Experimente as tonalidades na fachada e leve sua ideia para a Barbieri e Costa Pinturas. Vamos conversar sobre a pintura da sua casa?</p>
         </div>
         <figure className="visualizer-figure">
-          <span className="visualizer-note" aria-hidden="true">Experimente uma cor!</span>
+          <span className="visualizer-note" aria-hidden="true">Qual combina com você?</span>
           <div className="visualizer-house">
             <picture>
               <source srcSet={art.houseWebp} type="image/webp" />
@@ -276,7 +273,7 @@ function ColorVisualizer() {
           </div>
           <p className="visualizer-current" aria-live="polite">{current.name}</p>
           <a href={whatsapp(message)} className="btn btn-dark" target="_blank" rel="noopener noreferrer">
-            <span className="visualizer-cta-icon"><WhatsappLogo size={19} aria-hidden="true" /></span> Quero pintar minha casa
+            <span className="visualizer-cta-icon"><WhatsappLogo size={19} aria-hidden="true" /></span> Conversar sobre minha casa
           </a>
         </div>
       </div>
@@ -292,16 +289,16 @@ export function Footer() {
           <div className="footer-logo"><img src={art.logo} alt="" width="324" height="250" loading="lazy" /></div>
           <div>
             <p><strong>{business.brand}</strong></p>
-            <p>Pintura residencial, comercial e predial</p>
+            <p>Capricho e cuidado em cada pintura</p>
           </div>
         </div>
         <div className="footer-location">
-          <p>Atendimento em {business.coverage}.</p>
-          <a href={business.maps} target="_blank" rel="noopener noreferrer"><MapPin size={16} aria-hidden="true" /> Ver endereço no Google Maps</a>
+          <p>{business.coverage} · {business.hoursDisplay}.</p>
+          <a href={business.maps} target="_blank" rel="noopener noreferrer"><MapPin size={16} aria-hidden="true" /> {business.address.streetAddress}</a>
         </div>
         <div className="footer-social">
           <a href={whatsapp(business.messages.default)} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${business.phoneDisplay}`}><WhatsappLogo size={21} aria-hidden="true" /> {business.phoneDisplay}</a>
-          <a href={business.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram da FA Pinturas"><InstagramLogo size={22} aria-hidden="true" /></a>
+          <a href={business.instagram} target="_blank" rel="noopener noreferrer" aria-label={`Instagram da ${business.brand}`}><InstagramLogo size={22} aria-hidden="true" /></a>
         </div>
         <p className="footer-legal">© {new Date().getFullYear()} {business.brand}. Todos os direitos reservados.</p>
       </div>

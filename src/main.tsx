@@ -9,13 +9,14 @@ structuredData.text = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'HousePainter',
   name: business.brand,
-  description: 'Pintura residencial, comercial e predial, manutenção de imóveis e pequenos reparos.',
+  description: 'Serviços de pintura em Florianópolis, com base no Santinho. Atendimento 24 horas, todos os dias.',
   telephone: `+${business.phone}`,
   address: {
     '@type': 'PostalAddress',
     ...business.address,
   },
-  areaServed: ['Itajaí', 'Balneário Camboriú'],
+  areaServed: [business.coverage],
+  openingHours: business.openingHours,
   sameAs: [business.instagram],
   hasMap: business.maps,
 })

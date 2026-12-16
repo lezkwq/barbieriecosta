@@ -17,27 +17,27 @@ import LowerSections, { Footer } from './LowerSections'
 
 const nav = [
   ['inicio', 'Início'], ['servicos', 'Serviços'], ['como-funciona', 'Como funciona'],
-  ['diferenciais', 'Por que escolher'], ['avaliacoes', 'Avaliações'], ['cores', 'Cores'],
+  ['diferenciais', 'Nossa equipe'], ['avaliacoes', 'Avaliações'], ['cores', 'Cores'],
 ]
 
 const options = [
-  { category: 'Residencial', title: 'Renove sua casa', description: 'Pintura de casas, apartamentos e ambientes internos ou externos.', action: 'Orçamento personalizado', icon: House, color: 'yellow', message: business.messages.residential },
-  { category: 'Imóveis', title: 'Entrega de imóvel', description: 'Pintura para devolução de apartamentos, locações e preparação de imóveis.', action: 'Converse com a gente', icon: Key, color: 'cyan', message: business.messages.handover },
-  { category: 'Empresarial', title: 'Comercial e predial', description: 'Pintura e manutenção de estabelecimentos, fachadas e áreas comuns.', action: 'Solicite uma avaliação', icon: Buildings, color: 'blue', message: business.messages.commercial },
+  { category: 'Seu lar', title: 'Uma casa renovada', description: 'Novas cores para casas e apartamentos, com atenção ao acabamento.', action: 'Quero renovar meu lar', icon: House, color: 'yellow', message: business.messages.residential },
+  { category: 'Seu imóvel', title: 'Pronto para recomeçar', description: 'Vai mudar, alugar ou entregar o imóvel? Converse sobre a repintura.', action: 'Conversar sobre a pintura', icon: Key, color: 'cyan', message: business.messages.handover },
+  { category: 'Sua empresa', title: 'Um novo visual', description: 'Converse sobre a pintura do seu comércio, escritório ou fachada.', action: 'Pedir meu orçamento', icon: Buildings, color: 'blue', message: business.messages.commercial },
 ] as const
 
 const steps = [
-  { title: 'Vamos conversar', copy: 'Conte pelo WhatsApp o que você precisa pintar e onde fica o imóvel.', icon: ChatCircleDots, color: 'orange' },
-  { title: 'Seu orçamento', copy: 'Avaliamos as necessidades do serviço e combinamos os detalhes do orçamento.', icon: FileText, color: 'navy' },
-  { title: 'Combinamos a data', copy: 'Definimos com você o melhor momento para realizar a pintura.', icon: CalendarDots, color: 'yellow' },
-  { title: 'Hora de pintar', copy: 'Realizamos o serviço com atenção ao acabamento e cuidado com seu imóvel.', icon: PaintRoller, color: 'blue' },
+  { title: 'Conte sua ideia', copy: 'Chame no WhatsApp e diga o que precisa pintar. Nosso atendimento funciona 24 horas.', icon: ChatCircleDots, color: 'orange' },
+  { title: 'Alinhe os detalhes', copy: 'Envie fotos e a localização do imóvel para conversar sobre o serviço e o orçamento.', icon: FileText, color: 'navy' },
+  { title: 'Combine a data', copy: 'Acerte com a equipe os prazos e o melhor horário para a execução da pintura.', icon: CalendarDots, color: 'yellow' },
+  { title: 'Renove seu espaço', copy: 'Do início ao acabamento, cada detalhe conta para dar uma nova vida ao seu imóvel.', icon: PaintRoller, color: 'blue' },
 ] as const
 
 const services = [
-  { title: 'Pintura residencial', copy: 'Renove sua casa ou apartamento com pintura de paredes, ambientes internos, áreas externas e acabamentos.', icon: PaintBrushBroad, color: 'orange', message: business.messages.residential },
-  { title: 'Pintura comercial', copy: 'Valorize a aparência da sua empresa com pintura para lojas, escritórios e outros espaços comerciais.', icon: Storefront, color: 'navy', message: business.messages.commercial },
-  { title: 'Pintura e manutenção predial', copy: 'Pintura de fachadas, áreas comuns e serviços de manutenção para imóveis e edifícios.', icon: Buildings, color: 'cyan', message: business.messages.maintenance },
-  { title: 'Imobiliárias e pequenos reparos', copy: 'Pintura para entrega de imóveis, preparação para novas locações e pequenos reparos em ambientes residenciais e comerciais.', icon: Key, color: 'yellow', message: business.messages.realtor },
+  { title: 'Pintura de casas e apartamentos', copy: 'Quer mudar as cores do seu lar? Conte com capricho e atenção aos detalhes para renovar seus ambientes.', icon: PaintBrushBroad, color: 'orange', message: business.messages.residential },
+  { title: 'Pintura de espaços comerciais', copy: 'Uma nova pintura faz diferença na apresentação do seu negócio. Fale com a equipe sobre o seu espaço.', icon: Storefront, color: 'navy', message: business.messages.commercial },
+  { title: 'Pintura externa e fachadas', copy: 'Dê um novo visual à parte de fora do imóvel. Converse sobre as superfícies, as cores e o acabamento desejado.', icon: Buildings, color: 'cyan', message: business.messages.maintenance },
+  { title: 'Repintura e renovação', copy: 'Para mudar de ambiente ou preparar o imóvel para uma nova fase, combine a pintura e os detalhes pelo WhatsApp.', icon: Key, color: 'yellow', message: business.messages.realtor },
 ] as const
 
 function ContactLink({ children, className, message }: { children: ReactNode; className: string; message?: string }) {
@@ -64,13 +64,13 @@ function Header({ scrolled }: { scrolled: boolean }) {
   return (
     <header id="site-header" className="site-header" data-scrolled={scrolled}>
       <div className="shell header-inner">
-        <a href="#inicio" className="site-brand" aria-label="FA Pinturas, início">
-          <img src={asset('assets/brand/logo-header.png')} alt="" width="122" height="72" />
+        <a href="#inicio" className="site-brand" aria-label={`${business.brand}, início`}>
+          <img src={asset('assets/brand/wordmark.svg')} alt="" width="122" height="72" />
         </a>
         <nav className="desktop-nav" aria-label="Navegação principal">
           {nav.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
         </nav>
-        <ContactLink className="btn header-contact">Meu orçamento</ContactLink>
+        <ContactLink className="btn header-contact">Pedir orçamento</ContactLink>
         <button id="menu-toggle" type="button" className="menu-toggle" aria-label="Abrir menu" aria-controls="menu-mobile" aria-expanded={menuOpen} onClick={() => {
           dialog.current?.showModal()
           setMenuOpen(true)
@@ -86,7 +86,7 @@ function Header({ scrolled }: { scrolled: boolean }) {
           <nav aria-label="Navegação em dispositivos móveis">
             {nav.map(([id, label]) => <a key={id} href={`#${id}`} onClick={() => dialog.current?.close()}>{label}</a>)}
           </nav>
-          <ContactLink className="btn btn-dark"><WhatsappLogo size={21} aria-hidden="true" /> Meu orçamento</ContactLink>
+          <ContactLink className="btn btn-dark"><WhatsappLogo size={21} aria-hidden="true" /> Pedir orçamento</ContactLink>
         </div>
       </dialog>
     </header>
@@ -105,9 +105,9 @@ function Hero() {
       </picture>
       <div className="shell hero-shell">
         <div className="hero-copy">
-          <p className="hero-location">Pintura em Itajaí e região</p>
-          <h1 id="hero-title">O que você<br />precisa pintar?</h1>
-          <p className="hero-description">Pintura residencial, comercial e predial com cuidado, capricho e atenção aos detalhes.</p>
+          <p className="hero-location">Pintura em Florianópolis · Santinho</p>
+          <h1 id="hero-title">Seu imóvel<br />de cara nova.</h1>
+          <p className="hero-description">Pintura com capricho, organização e atenção aos detalhes. Aberto 24 horas, todos os dias.</p>
           <div className="hero-choices">
             <ContactLink className="btn hero-residential" message={business.messages.residential}>
               <span className="button-icon"><House size={20} aria-hidden="true" /></span>
@@ -115,12 +115,12 @@ function Hero() {
             </ContactLink>
             <ContactLink className="btn btn-dark hero-commercial" message={business.messages.commercial}>
               <span className="button-icon"><PaintRoller size={20} aria-hidden="true" /></span>
-              Comercial e predial
+              Comercial
             </ContactLink>
           </div>
           <a className="hero-rating" aria-label={business.rating} href={business.maps} target="_blank" rel="noopener noreferrer">
             <span className="hero-stars" aria-hidden="true">{Array.from({ length: 5 }, (_, index) => <Star key={index} weight="fill" size={15} />)}</span>
-            4,9 no Google <span aria-hidden="true">·</span> 65+ avaliações
+            5,0 no Google <span aria-hidden="true">·</span> 7 avaliações
           </a>
         </div>
       </div>
@@ -146,9 +146,9 @@ function PaintingOptions() {
           ))}
         </div>
         <div className="options-copy">
-          <p className="options-heading">Cada pintura tem<br /><strong>suas necessidades.</strong></p>
-          <p className="options-description">Seja para renovar um ambiente, preparar um imóvel para entrega ou melhorar a aparência da sua empresa, conte com a FA Pinturas para avaliar o serviço e orientar você na escolha da melhor solução.</p>
-          <ContactLink className="btn btn-light">Solicitar orçamento</ContactLink>
+          <p className="options-heading">Seu espaço merece<br /><strong>um novo cuidado.</strong></p>
+          <p className="options-description">Da casa ao espaço de trabalho, uma boa pintura valoriza cada ambiente. A Barbieri e Costa Pinturas está no Santinho, em Florianópolis, para conversar sobre o seu projeto e combinar um serviço com atenção aos detalhes.</p>
+          <ContactLink className="btn btn-light">Falar com a equipe</ContactLink>
         </div>
       </div>
     </section>
@@ -160,7 +160,7 @@ function Process() {
     <section id="como-funciona" className="process" aria-labelledby="process-title">
       <div className="transition transition-process" aria-hidden="true" />
       <div className="shell process-content">
-        <h2 id="process-title">Da primeira conversa<br /><strong>à entrega da pintura.</strong></h2>
+        <h2 id="process-title">Sua ideia ganha cor<br /><strong>com tudo combinado.</strong></h2>
         <ol className="step-grid">
           {steps.map(({ title, copy, icon: Icon, color }, index) => (
             <li key={title} className={`step-card accent-${color}`}>
@@ -172,8 +172,8 @@ function Process() {
             </li>
           ))}
         </ol>
-        <p className="process-note">Converse diretamente com quem entende de pintura e tire suas dúvidas antes de contratar.</p>
-        <ContactLink className="btn btn-dark"><WhatsappLogo className="cta-icon" size={20} aria-hidden="true" /> Conversar pelo WhatsApp</ContactLink>
+        <p className="process-note">Atendimento 24 horas para conversar sobre a sua pintura. A execução é combinada com você.</p>
+        <ContactLink className="btn btn-dark"><WhatsappLogo className="cta-icon" size={20} aria-hidden="true" /> Chamar no WhatsApp</ContactLink>
       </div>
     </section>
   )
@@ -183,7 +183,7 @@ function Services() {
   return (
     <section id="servicos" className="services" aria-labelledby="services-title">
       <div className="shell">
-        <h2 id="services-title">Nossos <strong>serviços</strong></h2>
+        <h2 id="services-title">Pintura para <strong>seu espaço</strong></h2>
         <div className="service-grid">
           {services.map(({ title, copy, icon: Icon, color, message }) => (
             <a className={`service-card accent-${color}`} key={title} href={whatsapp(message)} target="_blank" rel="noopener noreferrer">
@@ -233,7 +233,7 @@ export default function App() {
       </main>
       <Footer />
       <div id="whatsapp-fixo" className="floating-cta" data-active={heroExited} inert={!heroExited}>
-        <ContactLink className="btn btn-dark"><WhatsappLogo size={23} aria-hidden="true" /> Solicitar orçamento</ContactLink>
+        <ContactLink className="btn btn-dark"><WhatsappLogo size={23} aria-hidden="true" /> Pedir meu orçamento</ContactLink>
       </div>
     </>
   )
